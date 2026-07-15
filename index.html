@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Projects</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    iframe {
+      width: 100%;
+      height: 200px;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      background: white;
+    }
+    .dark iframe {
+      border-color: #374151;
+    }
+    .box {
+      margin-bottom: 30px;
+    }
+  </style>
+</head>
+<body class="bg-gray-100 dark:bg-gray-950 py-8">
+
+  <div class="max-w-5xl mx-auto px-4">
+    
+    <div id="boxes" class="space-y-8">
+      <!-- Boxes will be added here -->
+    </div>
+
+  </div>
+
+  <script>
+    const projects = [
+      { id: 1, url: "https://12z.vercel.app/" },
+      { id: 2, url: "https://imagex-ten.vercel.app/" },
+      { id: 3, url: "https://boxt-vert.vercel.app/" },
+      { id: 4, url: "https://school-vk85.vercel.app/" },
+      { id: 5, url: "https://schoolerp1-framhtml.vercel.app/" },
+      { id: 6, url: "https://htmlcloudlinkmain.onrender.com/69cbdd18b93367e805edf0f0#key=11dcf781" },
+      { id: 7, url: "https://htmlcloudlinkmain.onrender.com/69ea74b7d20ad5f65bd98674#key=54948e33" },
+      { id: 8, url: "https://rezorpaytest.onrender.com" },
+      { id: 9, url: "https://image-rose-gamma.vercel.app/" },
+      { id: 10, url: "https://employ2.vercel.app/" },
+      { id: 11, url: "https://gyt-five.vercel.app/" },
+      { id: 12, url: "https://gps4.netlify.app/" },
+      { id: 13, url: "https://product-seven-chi.vercel.app/" },
+      { id: 14, url: "https://webpagedesigrn.netlify.app/" },
+      { id: 15, url: "https://gym1-seven.vercel.app/" },
+      { id: 16, url: "https://employ1.vercel.app/" },
+      { id: 17, url: "https://stundent6-attend-git-main-akhil80gits-projects.vercel.app/" },
+      { id: 18, url: "https://akhil80git.github.io/Fynex/" },
+      { id: 19, url: "https://akhil80git.github.io/desigenWeb/" },
+      { id: 20, url: "https://akhil80git.github.io/styleWebsite/" },
+      { id: 21, url: "https://nikhiladvansfullsite.vercel.app/" },
+      { id: 22, url: "https://tanneidfirstp.onrender.com/" },
+      { id: 23, url: "https://mpllopp.netlify.app/" },
+      { id: 24, url: "https://mzmssn.netlify.app/" },
+      { id: 25, url: "https://gymtrac.netlify.app/" },
+      { id: 26, url: "https://rmkc.netlify.app/" },
+      { id: 27, url: "https://greytplm.netlify.app/" },
+      { id: 28, url: "https://hrty.netlify.app/" },
+      { id: 29, url: "https://humbo.netlify.app/" },
+      { id: 30, url: "https://shssbsn.netlify.app/" },
+      { id: 31, url: "https://vcfdr.netlify.app/" },
+      { id: 32, url: "https://fftyr.netlify.app/" },
+      { id: 33, url: "https://llhpo.netlify.app/" },
+      { id: 34, url: "https://oooom.netlify.app/" },
+      { id: 35, url: "https://ppbnm.netlify.app/" },
+      { id: 36, url: "https://ghplo.netlify.app/" },
+      { id: 37, url: "https://ybxkj.netlify.app/" },
+      { id: 38, url: "https://tymx.netlify.app/" },
+      { id: 39, url: "https://reactgymfirebace.firebaseapp.com/" },
+      { id: 40, url: "https://oplotp.firebaseapp.com/" },
+      { id: 41, url: "https://easystudyacademy.com/" },
+      { id: 42, url: "https://www.vertax.online/" },
+      { id: 43, url: "https://vertax.online/" },
+      { id: 44, url: "https://trygoogleathountication.vercel.app/" },
+      { id: 45, url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/" }
+    ];
+
+    const container = document.getElementById('boxes');
+
+    projects.forEach(project => {
+      const box = document.createElement('div');
+      box.className = "box";
+      box.innerHTML = `
+        <iframe 
+          src="${project.url}" 
+          loading="lazy"
+          allowfullscreen>
+        </iframe>
+      `;
+      container.appendChild(box);
+    });
+  </script>
+
+</body>
+</html>
